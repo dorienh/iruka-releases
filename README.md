@@ -47,7 +47,7 @@ More on [iruka.sh](https://iruka.sh).
 ## Features
 
 ### Dual pane
-Open two folders side by side and drag files between them. Each pane has its own terminal.
+Open two folders side by side and drag files between them. Each pane has its own terminal. Swap the two panes with ⌘U, or right-click a folder and choose **Open in Other Pane**.
 
 ### Three view modes
 - **Icon grid** (⌘1) — adaptive grid of file icons
@@ -172,10 +172,12 @@ drag-and-drop modifiers, the Drop Stack, column view and the rest.
 | Toggle dual pane | `⌘\` |
 | Switch pane | `⇥` |
 | Copy / move to other pane | `F5` / `F6` — or `⌘⌥C` / `⌘⌥M` |
+| Swap the two panes | `⌘U` |
 | **Compare / close the diff pane** | `⌘⇧C` |
 | **Review every change in the repository** | `⌘⇧U` |
 | **Next / previous file in the review** | `⌥↓` / `⌥↑` |
-| Zoom the preview or the diff | `⌘−` / `⌘=` / `⌘0` |
+| Larger / smaller / default icons in the file list | `⌘=` / `⌘−` / `⌘0` |
+| Zoom the preview or the diff (when it has focus) | `⌘−` / `⌘=` / `⌘0` |
 | Toggle hidden files | `⌘⇧.` |
 | Toggle terminal | `F4` |
 | Focus terminal ↔ file browser | `⌘⌥T` |
