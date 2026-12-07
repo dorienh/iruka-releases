@@ -8,6 +8,51 @@
     <description>Iruka release notes</description>
     <language>en</language>
     <item>
+      <title>Iruka 1.2.2.0</title>
+      <pubDate>Mon, 07 Dec 2026 02:45:42 +0000</pubDate>
+      <sparkle:version>103</sparkle:version>
+      <sparkle:shortVersionString>1.2.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>The One With Swap Panes and Bigger Icons</h3>
+<h4>Added</h4>
+<ul>
+<li><strong>Share files from the right-click menu.</strong> Right-click a file and choose <strong>Share…</strong> to send it with AirDrop, Mail, Messages and other services. The share menu opens at the place you clicked. If you right-click a selected file, Iruka shares all the selected files.</li>
+<li><strong>Open a folder in the other pane.</strong> Right-click a folder and choose <strong>Open in Other Pane</strong>. The folder opens in the other pane, and the current pane does not change. If dual pane is off, Iruka turns it on.</li>
+<li><strong>Swap the two panes.</strong> In dual pane, choose <strong>View &gt; Swap Panes</strong> or press ⌘U. The two panes change folders, view modes and selections. Each pane keeps its tabs and its terminal.</li>
+<li><strong>Change the icon size with ⌘+ and ⌘−.</strong> Click in the file list, then press ⌘+ for larger icons or ⌘− for smaller icons. Press ⌘0 to go back to the default size. This works in list view, column view and icon view. Iruka keeps the size after a restart. When the preview pane or the review pane is open, these keys zoom that pane.</li>
+<li><strong>Move protected apps to the Trash with your password.</strong> Some apps in /Applications belong to the system, for example apps from the App Store or from an installer. Before, Iruka could not move them to the Trash and showed an error. Now Iruka asks for an administrator password, as Finder does. After you enter it, Iruka does not ask again for about five minutes. To put an item back with Undo, Iruka can ask for the password again. Iruka does not ask for the password for iCloud files or other cloud files. These files show the usual error.</li>
+</ul>
+<h4>Changed</h4>
+<ul>
+<li><strong>Iruka checks your license with iruka.sh.</strong> Before, Iruka sent license checks to Lemon Squeezy. Lemon Squeezy stops on 31 March 2027. Older versions of Iruka cannot activate a license after that date. Your license key and your activated Macs do not change.</li>
+<li><strong>Iruka works offline for up to 60 days.</strong> Iruka checks your license when your Mac is online. If Iruka cannot check your license for 60 days, it asks you to connect to the internet. When your Mac is online again, click <strong>Try Again</strong>. Iruka shows a warning 15 days before this happens.</li>
+<li><strong>Iruka identifies each activated Mac.</strong> Iruka sends a code that it makes from the hardware ID of your Mac. The code does not contain the hardware ID. It helps to apply the activation limit of your license.</li>
+<li><strong>Iruka tells you when a renewal covers fewer Macs.</strong> A Personal renewal on a Team license extends updates on 3 Macs. Iruka now shows a note after you apply it. To renew updates on all 10 Macs, buy a Team renewal.</li>
+</ul>
+<h4>Fixed</h4>
+<ul>
+<li><strong>Closing the find bar in a preview returns to the file list.</strong> Before, <strong>Esc</strong> or <strong>Done</strong> in the find bar moved the keyboard to the terminal.</li>
+<li><strong>Macs with short names can activate.</strong> Before, Iruka could not activate a license on a Mac with a name of one or two characters.</li>
+<li><strong>A drop from another app uses the correct files.</strong> Before, if you dragged files out of Iruka to Finder or the Desktop, Iruka kept a record of them. A later drop from Mail or another app then moved those old files. Iruka now forgets the files when each drag ends.</li>
+<li><strong>Drops into icon view move files on the same disk.</strong> Before, icon view copied all files that you dragged in from another app. Now icon view works like list view. Files from the same disk move, and files from a different disk are copied. Hold ⌥ to copy, or hold ⌘ to move.</li>
+<li><strong>Copy and paste of files works after you use the preview.</strong> Before, ⌘C could copy text from the preview after you selected files in the list. Then ⌘V pasted nothing, or a file that you copied earlier. This happened most after you selected files with a drag. ⌘C, ⌘X, ⌘V and ⌘A now use the files when you click in the list. They use the preview when you click in the preview, also for PDF and web pages.</li>
+<li><strong>Paste uses only the most recent copy.</strong> Before, if you copied text after you copied files, ⌘V in the list could paste the old files again.</li>
+<li><strong>A move does not remove a newer copy from the clipboard.</strong> Before, if you copied something while a cut and paste was in progress, the clipboard became empty when the move ended.</li>
+<li><strong>Deactivate clears an old error.</strong> Before, if you clicked <strong>Deactivate this Mac</strong> while offline and then again when online, the offline error stayed on the screen.</li>
+<li><strong>License errors say what happened.</strong> Before, Iruka said that it could not reach the license server for all problems. Now it shows a different message when the server replied but Iruka could not verify the reply.</li>
+<li><strong>Deactivate shows the correct trial status.</strong> Before, Iruka showed "30 days remaining" after you deactivated a Mac. Iruka now shows the trial days that are left. If your trial has ended, Iruka asks for a license immediately.</li>
+</ul>
+<p>---</p>
+      ]]></description>
+      <enclosure
+        url="https://github.com/dorienh/iruka-releases/releases/download/v1.2.2.0/Iruka-1.2.2.0.dmg"
+        sparkle:edSignature="2F2X4dkSvjk0j2VCd8ziYuNCorZjPWGrwsPRtLJ6F+juCP2wlqH1xWUzhMLOf+/U4ctu9Zeyama5oy2ZfMl4Cw=="
+        length="12501694"
+        type="application/octet-stream"/>
+    </item>
+
+    <item>
       <title>Iruka 1.2.1.2</title>
       <pubDate>Wed, 25 Nov 2026 16:43:21 +0000</pubDate>
       <sparkle:version>102</sparkle:version>
