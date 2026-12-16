@@ -8,6 +8,45 @@
     <description>Iruka release notes</description>
     <language>en</language>
     <item>
+      <title>Iruka 1.2.2.1</title>
+      <pubDate>Wed, 16 Dec 2026 12:33:12 +0000</pubDate>
+      <sparkle:version>104</sparkle:version>
+      <sparkle:shortVersionString>1.2.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>The One With Preview Pages and Wider Columns</h3>
+<h4>Added</h4>
+<ul>
+<li><strong>Drop pages from Preview into Iruka.</strong> Drag one or more pages from the sidebar of Preview into an Iruka folder. Iruka makes a PDF file for each drop, as Finder does. This also works for photos from Photos and for other apps that drag a file that does not exist yet. You can drop on the file list, a folder, a tab, a column or a folder in the sidebar. Choose <strong>Edit &gt; Undo</strong> to remove the new file. If the folder is on a server or another disk, Iruka first prepares the file on that disk. If this is not possible, Iruka shows a message with the location of the file on your Mac.</li>
+<li><strong>Set the icon size in Settings.</strong> Open <strong>Settings &gt; Appearance</strong> and use <strong>Icon size</strong> below <strong>Text size</strong>. Before, you could change the icon size only with ⌘+ and ⌘− in the file list.</li>
+<li><strong>Iruka protects your Photos library.</strong> Iruka does not move, rename, delete or add items inside a Photos library. Before, a drag or a command could change the files that Photos manages, and this can damage the library. To get a photo, drag it from Photos. To delete one, use Photos.</li>
+<li><strong>Choose the default app for a file type.</strong> Right-click a file and choose <strong>Open With &gt; Set Default for “.pdf” Files</strong>. Then choose an app. Iruka opens all files of that type with this app, and Finder does too. A check mark shows the current default app. This menu shows only for file types that macOS knows.</li>
+<li><strong>Change the width of a column in column view.</strong> Drag the line at the right edge of a column. To fit a column to its longest file name, double-click that line. New columns open at the width that you set last, and Iruka keeps this width after a restart. Before, all columns were 250 points wide, and long names were cut off.</li>
+<li><strong>Put the selected items in a new folder.</strong> Select some items and choose <strong>File &gt; New Folder with Selection</strong>, or press ⌃⌘N. You can also right-click a selected item. Type a name for the folder. Iruka makes the folder and moves the items into it. Choose <strong>Edit &gt; Undo</strong> to put the items back. All the items must be in the same folder.</li>
+<li><strong>Choose the exact text size.</strong> Open <strong>Settings &gt; Appearance</strong> and click <strong>−</strong> or <strong>+</strong> next to <strong>Text size</strong>. You can set the size of file names from 9 to 20 points. Before, there were only three sizes, and none was smaller than 13 points. To make the rows of the list smaller too, click in the file list and press ⌘−.</li>
+</ul>
+<h4>Fixed</h4>
+<ul>
+<li><strong>Move files in iCloud Drive and other cloud storage to the Trash.</strong> Sometimes macOS did not let Iruka move a cloud file to the Trash, and Iruka showed an error that said the quarantine flag of the file can be the cause. This was not correct. macOS lets an app trash cloud files only in a folder that you chose in an Open panel. Full Disk Access does not count. Now, the first time macOS refuses, Iruka asks for permission and shows an Open panel at the cloud folder, for example iCloud Drive. Click <strong>Allow</strong>, and Iruka moves the file to the Trash. macOS remembers this, so Iruka does not ask again. Put Back in Finder and Undo work. If you click Cancel, Iruka shows the error and does not ask again until you open Iruka again.</li>
+<li><strong>A small folder no longer opens blank in list view.</strong> Before, list view could show an empty pane after you opened a folder with few items. The status bar showed the correct number of items, and Refresh did not help. This happened most often after a folder with many items. It also happened when you opened a new, empty folder and then added files to it. Now the list always starts at the top of the new folder.</li>
+<li><strong>Files show in a new folder.</strong> Before, a folder that was made and filled in the same moment could stay empty in Iruka. This happened, for example, when Dropbox synced a folder or another app copied one. The files showed only after a refresh. Now Iruka shows them.</li>
+<li><strong>A permission error names the quarantine flag.</strong> macOS marks some files as quarantined. If Iruka has no permission to delete or download such a file, the error now tells you about the flag. Try the same action in Finder.</li>
+<li><strong>A small window keeps the file list visible.</strong> Before, if you made the window very small, the terminal kept its height and the file list became too small to use. Now the file list keeps a minimum height, and the terminal becomes smaller. The terminal returns to its height when you make the window larger.</li>
+<li><strong>Open With is near the top of the menu in column view.</strong> Before, when you right-clicked a file in column view, <strong>Open With</strong> was the last item in the menu. Now it is under <strong>Open</strong>, in the same place as in list view and icon view. It also shows the default app and <strong>Other…</strong>, as in list view.</li>
+<li><strong>The last column in column view shows its edge.</strong> Move the pointer to the right edge of the last column to see the line, and drag it to change the width. When the column gets wider than the window, the columns scroll to show its edge.</li>
+<li><strong>Batch Rename is in the column view menu.</strong> Select two or more files in column view and right-click one of them. Choose <strong>Batch Rename…</strong>. Before, this item was only in the list view and the icon view.</li>
+<li><strong>The selection does not keep an item that is gone.</strong> Before, after you used Undo on <strong>New Folder with Selection</strong>, the removed folder stayed selected. The status bar and the info pane showed it. Now Iruka removes it from the selection.</li>
+</ul>
+<p>---</p>
+      ]]></description>
+      <enclosure
+        url="https://github.com/dorienh/iruka-releases/releases/download/v1.2.2.1/Iruka-1.2.2.1.dmg"
+        sparkle:edSignature="0q7SsOqimCOFChr69pg0UMLvP/+1HMcNB1U/buGewSoZwZqNNnj7K2py2leZTUZCFNXAkhMp+0G3J/j4U3vVDg=="
+        length="12674237"
+        type="application/octet-stream"/>
+    </item>
+
+    <item>
       <title>Iruka 1.2.2.0</title>
       <pubDate>Mon, 07 Dec 2026 02:45:42 +0000</pubDate>
       <sparkle:version>103</sparkle:version>
